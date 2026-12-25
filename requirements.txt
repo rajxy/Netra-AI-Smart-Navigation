@@ -1,5 +1,5 @@
-ultralytics>=8.0.0
-opencv-python>=4.8.0
-pyttsx3>=2.90
-numpy>=1.24.0
-torch>=2.0.0
+Flask>=3.0,<4
+gunicorn>=22.0,<24
+ultralytics>=8.3,<9
+opencv-python-headless>=4.10,<5
+numpy>=1.26,<3
